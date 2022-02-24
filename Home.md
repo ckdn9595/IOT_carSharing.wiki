@@ -2,7 +2,7 @@
 
 ## 메뉴
 [Frontend](Frontend)
-- [UI / UX](UI / UX)
+- [UI / UX](UI/UX)
 - [test](test)  
 - [Next.js](Next.js)
 
@@ -16,8 +16,8 @@
 
 [Hardware](Hardware)
 - [HW 설계](HW-설계)
-- [HW Client](HW Client)
-  - [MQTT Client](MQTT Client)
+- [HW Client](HWClient)
+  - [MQTT Client](MQTTClient)
 
 [팀프로젝트 기본 컨벤션](팀프로젝트-기본-컨벤션)  
 - [Git 컨벤션](Git-컨벤션)
